@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081a35">
+  <meta name="description" content="THE PARA CLASSES, Ekangarsarai, Nalanda — पैरामेडिकल की संपूर्ण तैयारी हिंदी में।">
+  <title>THE PARA CLASSES | पैरामेडिकल की संपूर्ण तैयारी</title>
+  <style>
+    :root{--navy:#081a35;--navy2:#102b50;--gold:#d9ad58;--cream:#f7f4ed;--ink:#182338;--muted:#657187}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    .topbar{background:#061329;color:#dce5f2;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 8px 25px #06132925}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:800;letter-spacing:1px}
+    .brand strong{display:block;font-size:18px;letter-spacing:1.2px}.brand small{color:#e7c987;font-size:11px;letter-spacing:1.5px}
+    nav{display:flex;align-items:center;gap:24px;font-size:14px;color:#e6ebf3}nav a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:7px;background:var(--gold);color:#10203a;font-weight:700;border:1px solid var(--gold);transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn.outline{background:transparent;color:white;border-color:#d9ad58}
+    .menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 12px;border-radius:6px;font-size:20px}
+    .hero{background:radial-gradient(circle at 80% 20%,#23446b 0,#102b50 30%,#081a35 72%);color:white;padding:92px 0 86px;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d9ad5838;border-radius:50%;right:-130px;bottom:-240px;box-shadow:0 0 0 35px #d9ad5810,0 0 0 75px #d9ad5808}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative;z-index:1}
+    .eyebrow{color:#edcc89;font-size:13px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase}
+    h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:16px 0;color:#fff;letter-spacing:1px}
+    h1 span{color:var(--gold)}.hero p{font-size:19px;color:#dbe4f0;max-width:590px;margin:20px 0 28px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-card{border:1px solid #d9ad5870;background:#ffffff0c;backdrop-filter:blur(8px);border-radius:18px;padding:28px}
+    .hero-card .seal{width:82px;height:82px;margin:0 auto 18px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px;font-weight:800}
+    .hero-card h3{text-align:center;color:#fff;font-size:21px;margin:0 0 8px}.hero-card p{text-align:center;font-size:15px;margin:0;color:#d8e1ed}
+    .hero-points{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:22px;color:#e9d6ad;font-size:13px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head .eyebrow{color:#a77b2e}
+    h2{font-size:clamp(28px,4vw,40px);line-height:1.2;color:var(--navy);margin:10px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .courses{background:var(--cream)}.course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .course{background:white;border:1px solid #e9e2d5;border-radius:13px;padding:25px 20px;box-shadow:0 10px 30px #15243b08;transition:.2s}
+    .course:hover{transform:translateY(-5px);box-shadow:0 16px 35px #15243b12}.course .num{color:#b88a3e;font-weight:800;font-size:13px;letter-spacing:1px}
+    .course h3{color:var(--navy);font-size:20px;margin:12px 0 8px}.course p{font-size:14px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-panel{background:var(--navy);border-radius:16px;padding:34px;color:white;position:relative;overflow:hidden}
+    .about-panel:after{content:"TPC";position:absolute;right:8px;bottom:-36px;font-size:100px;font-weight:900;color:#ffffff0b}
+    .about-panel h3{font-size:25px;color:#f0d49b;margin:0 0 12px}.about-panel p{color:#dce5f0}
+    .checklist{list-style:none;padding:0;margin:22px 0 0}.checklist li{margin:12px 0;color:#eef2f7}.checklist li:before{content:"✓";color:var(--gold);font-weight:bold;margin-right:10px}
+    .about-copy p{color:var(--muted)}.mini-stat{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}.mini-stat div{border-left:3px solid var(--gold);padding-left:12px}.mini-stat b{display:block;color:var(--navy);font-size:18px}.mini-stat small{color:var(--muted)}
+    .admission{background:linear-gradient(120deg,#081a35,#16385f);color:white}.admission h2{color:white}.admission .section-head p{color:#d1dbea}
+    .admission-box{max-width:760px;margin:auto;background:#ffffff0d;border:1px solid #ffffff2a;border-radius:16px;padding:30px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-size:13px;color:#e8d5ad;margin-bottom:6px}
+    input,select,textarea{width:100%;padding:13px 14px;border-radius:7px;border:1px solid #ffffff35;background:#fff;color:#17243a;font:inherit;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold)}.full{grid-column:1/-1}form button{cursor:pointer;font:inherit}
+    .form-note{font-size:12px;color:#cbd7e7;margin:12px 0 0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{padding:28px;border:1px solid #e8e2d7;border-radius:14px}
+    .contact-card h3{color:var(--navy);margin:0 0 12px}.contact-card p{color:var(--muted);margin:8px 0}.phone{display:block;color:#8b6427;font-weight:700;margin:8px 0}
+    footer{background:#061329;color:#dce5f2;padding:26px 0;text-align:center;font-size:13px}footer strong{color:var(--gold)}
+    .whatsapp{position:fixed;right:20px;bottom:20px;background:#1fbd63;color:white;border-radius:50px;padding:13px 18px;font-weight:700;box-shadow:0 8px 24px #0003;z-index:20}
+    @media(max-width:850px){nav{display:none;position:absolute;left:0;right:0;top:76px;background:#081a35;padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:70px 0}.hero-card{max-width:480px}.course-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){section{padding:58px 0}.topbar .container{justify-content:center;text-align:center}.course-grid,.contact-grid,form{grid-template-columns:1fr}.full{grid-column:auto}.admission-box{padding:20px}.hero p{font-size:16px}.brand strong{font-size:15px}.whatsapp{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>📍 Ekangarsarai, Nalanda, Bihar</span><span>📞 8434066561&nbsp; | &nbsp;9835852619</span></div></div>
+  <header><div class="container nav">
+    <a class="brand" href="#home"><div class="logo">TPC</div><div><strong>THE PARA CLASSES</strong><small>LEARN • PREPARE • SUCCEED</small></div></a>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">हमारे बारे में</a><a href="#courses">Courses</a><a href="#admission">Admission</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#admission">Enquiry Now</a><button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container hero-grid">
+      <div><div class="eyebrow">Your path to a brighter future</div><h1>THE <span>PARA CLASSES</span></h1>
+        <p>पैरामेडिकल की संपूर्ण तैयारी हिंदी में</p>
+        <div class="hero-actions"><a class="btn" href="#courses">हमारे Courses देखें</a><a class="btn outline" href="#admission">Admission Enquiry</a></div>
+        <div class="hero-points"><span>✦ मार्गदर्शन</span><span>✦ लक्ष्य पर फोकस</span><span>✦ बेहतर तैयारी</span></div>
+      </div>
+      <div class="hero-card"><div class="seal">TPC</div><h3>आपके सपनों की तैयारी</h3><p>सही दिशा, नियमित अभ्यास और बेहतर मार्गदर्शन के साथ अपने लक्ष्य की ओर कदम बढ़ाएं।</p></div>
+    </div></section>
+
+    <section class="courses" id="courses"><div class="container">
+      <div class="section-head"><div class="eyebrow">Our Courses</div><h2>हमारे कोर्स</h2><p>अपने करियर के लक्ष्य के अनुसार कोर्स चुनें और तैयारी की शुरुआत करें।</p></div>
+      <div class="course-grid">
+        <article class="course"><div class="num">01 / COURSE</div><h3>Paramedical</h3><p>पैरामेडिकल प्रवेश परीक्षाओं की तैयारी।</p></article>
+        <article class="course"><div class="num">02 / COURSE</div><h3>Polytechnic</h3><p>पॉलिटेक्निक प्रवेश परीक्षा के लिए तैयारी।</p></article>
+        <article class="course"><div class="num">03 / COURSE</div><h3>B.Pharma</h3><p>बी.फार्मा प्रवेश की तैयारी के लिए मार्गदर्शन।</p></article>
+        <article class="course"><div class="num">04 / COURSE</div><h3>D.Pharma</h3><p>डी.फार्मा प्रवेश की तैयारी के लिए मार्गदर्शन।</p></article>
+      </div>
+    </div></section>
+
+    <section id="about"><div class="container about-grid">
+      <div class="about-panel"><h3>THE PARA CLASSES</h3><p>पैरामेडिकल की संपूर्ण तैयारी हिंदी में</p><ul class="checklist"><li>कोर्स के अनुसार तैयारी</li><li>छात्रों के लिए मार्गदर्शन</li><li>लक्ष्य-आधारित अध्ययन</li><li>Enquiry के लिए सीधा संपर्क</li></ul></div>
+      <div class="about-copy"><div class="eyebrow">About Us</div><h2>आपकी सफलता की तैयारी यहीं से</h2><p>THE PARA CLASSES, Ekangarsarai में पैरामेडिकल, पॉलिटेक्निक, B.Pharma और D.Pharma की तैयारी के लिए आपका स्वागत है। हमारा उद्देश्य विद्यार्थियों को हिंदी में तैयारी की जानकारी और सही मार्गदर्शन उपलब्ध कराना है।</p><div class="mini-stat"><div><b>4 Courses</b><small>कोर्स विकल्प</small></div><div><b>Hindi</b><small>तैयारी की भाषा</small></div><div><b>Ekangarsarai</b><small>हमारा स्थान</small></div></div></div>
+    </div></section>
+
+    <section class="admission" id="admission"><div class="container"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Admission Enquiry</h2><p>अपनी जानकारी भरें। WhatsApp पर enquiry message तैयार हो जाएगा।</p></div>
+      <div class="admission-box"><form id="enquiryForm">
+        <div><label for="name">विद्यार्थी का नाम *</label><input id="name" name="name" required placeholder="अपना नाम लिखें"></div>
+        <div><label for="phone">मोबाइल नंबर *</label><input id="phone" name="phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10 अंकों का मोबाइल नंबर"></div>
+        <div class="full"><label for="course">कोर्स चुनें *</label><select id="course" name="course" required><option value="">कोर्स चुनें</option><option>Paramedical</option><option>Polytechnic</option><option>B.Pharma</option><option>D.Pharma</option></select></div>
+        <div class="full"><label for="message">आपका संदेश (वैकल्पिक)</label><textarea id="message" name="message" rows="3" placeholder="कोई सवाल हो तो लिखें"></textarea></div>
+        <div class="full"><button class="btn" type="submit">WhatsApp पर Enquiry भेजें ↗</button><p class="form-note">यह फॉर्म आपके WhatsApp ऐप में संदेश खोलेगा। भेजने से पहले आप उसे देख सकते हैं।</p></div>
+      </form></div>
+    </div></section>
+
+    <section id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Contact Us</div><h2>हमसे संपर्क करें</h2><p>कोर्स या नामांकन से जुड़ी जानकारी के लिए संपर्क करें।</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>📍 हमारा पता</h3><p>Railway Gumti के उत्तर, Bihar Road,<br>Ekangarsarai, Nalanda, Bihar</p><a class="phone" href="https://www.google.com/maps/search/?api=1&query=Railway+Gumti+Bihar+Road+Ekangarsarai+Nalanda+Bihar" target="_blank" rel="noopener">Google Maps पर देखें ↗</a></div>
+        <div class="contact-card"><h3>📞 Call / WhatsApp</h3><a class="phone" href="tel:+918434065661">8434066561</a><a class="phone" href="tel:+919835852619">9835852619</a><p>समय और admission की जानकारी के लिए कॉल करें।</p></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="container"><strong>THE PARA CLASSES</strong><br>पैरामेडिकल की संपूर्ण तैयारी हिंदी में<br>© <span id="year"></span> THE PARA CLASSES. All rights reserved.</div></footer>
+  <a class="whatsapp" href="https://wa.me/918434065661?text=Namaste%2C%20mujhe%20THE%20PARA%20CLASSES%20ke%20courses%20ki%20jankari%20chahiye." target="_blank" rel="noopener">☏ WhatsApp</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const course = document.getElementById('course').value;
+      const message = document.getElementById('message').value.trim();
+      const text = `Namaste THE PARA CLASSES!%0AStudent Name: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0ACourse: ${encodeURIComponent(course)}%0AMessage: ${encodeURIComponent(message || 'Please share course and admission details.')}`;
+      window.open('https://wa.me/918434065661?text=' + text, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
